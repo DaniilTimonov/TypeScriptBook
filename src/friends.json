@@ -1,0 +1,13 @@
+{
+  "count": 2,
+  "friends": [
+    {
+      "firstName": "Alex",
+      "lastName": "BOld"
+    },
+    {
+      "firstName": "Denis",
+      "lastName": "Koold"
+    }
+  ]
+}

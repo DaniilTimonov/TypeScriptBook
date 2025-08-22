@@ -1,0 +1,74 @@
+{
+"compilerOptions": {
+"lib": ["es2015"],
+"module": "commonjs",
+"outDir": "dist",
+"sourceMap": true,
+"strict": true,
+"target": "es6",
+"preserveConstEnums": true,
+"experimentalDecorators": true,
+"moduleResolution": "node",
+"esModuleInterop": true,
+"skipLibCheck": true,
+"noImplicitReturns": true
+},
+"include": [
+"src"
+],
+"exclude": [
+ "./zip.ts"
+ ]
+}
+
+Конечно, вот типичный .gitignore для TypeScript-проекта, который исключает каталоги node_modules, скомпилированные файлы, временные папки, и файлы конфигурации популярных IDE:
+
+```
+# Каталоги и скомпилированные файлы
+node_modules/
+dist/
+build/
+.tmp/
+.temp/
+out/
+coverage/
+
+# Логи
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Конфигурации IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.sw?
+*.code-workspace
+
+# MacOS и ОС
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+
+# Env-файлы
+.env
+.env.*
+
+# Тесты
+jest-cache/
+jest-output/
+
+# Бандлы
+*.tgz
+
+# Сервисы CI
+.nyc_output/
+```
+
+Этот файл достаточно универсален для большинства проектов на TypeScript.
+
+Хотите добавить что-то ещё в исключения?
